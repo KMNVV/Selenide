@@ -1,15 +1,20 @@
+package tests;
+
 import com.codeborne.selenide.Configuration;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
-import pages.LoginPage;
-import pages.ProjectsPage;
+import pages.*;
 
-import static com.codeborne.selenide.Selenide.clearBrowserCookies;
-import static com.codeborne.selenide.Selenide.closeWebDriver;
+
+
+import static com.codeborne.selenide.Selenide.*;
 
 public class BaseTest {
     LoginPage loginPage;
     ProjectsPage projectsPage;
+    LogOutPage logOutPage;
+    SubscriptionsPage subscriptionsPage;
+    ChangeLanguagePage changeLanguagePage;
 
     @BeforeMethod
     public void setup() {
@@ -21,13 +26,15 @@ public class BaseTest {
 
         loginPage = new LoginPage();
         projectsPage = new ProjectsPage();
+        logOutPage = new LogOutPage();
+        subscriptionsPage = new SubscriptionsPage();
+        changeLanguagePage = new ChangeLanguagePage();
     }
-
-
 
     @AfterMethod
     public void close() {
         clearBrowserCookies();
+        clearBrowserLocalStorage();
         closeWebDriver();
     }
 }
