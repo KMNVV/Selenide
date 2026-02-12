@@ -8,7 +8,6 @@ public class LoginTest extends BaseTest {
     public void checkPageOpen() {
         loginPage.openPage();
         loginPage.login();
-        projectsPage.pageOpen();
+        statisticsPage.pageOpen();
     }
-
 }

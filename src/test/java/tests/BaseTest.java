@@ -11,7 +11,7 @@ import static com.codeborne.selenide.Selenide.*;
 
 public class BaseTest {
     LoginPage loginPage;
-    ProjectsPage projectsPage;
+    StatisticsPage statisticsPage;
     LogOutPage logOutPage;
     SubscriptionsPage subscriptionsPage;
     ChangeLanguagePage changeLanguagePage;
@@ -25,7 +25,7 @@ public class BaseTest {
         Configuration.baseUrl = "https://test.skyrexio.com/login";
 
         loginPage = new LoginPage();
-        projectsPage = new ProjectsPage();
+        statisticsPage = new StatisticsPage();
         logOutPage = new LogOutPage();
         subscriptionsPage = new SubscriptionsPage();
         changeLanguagePage = new ChangeLanguagePage();
