@@ -9,16 +9,13 @@ public class LoginPage {
     final SelenideElement passwordInput = $("[id='password']");
     final SelenideElement loginButton = $("[type='submit']");
 
-    public void openPage(){
+    public void openPage() {
         open("login");
     }
 
     public void login() {
-
         userInput.setValue("wapime5273@newtrea.com");
         passwordInput.setValue("TestTest123");
         loginButton.click();
-
     }
-
 }
